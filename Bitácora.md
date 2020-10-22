@@ -10,3 +10,13 @@ En ella observamos que los valores crudos que se leen de los registros del acele
 [Registros acelerómetro](https://ibb.co/xF10k29)  
 
 Para la próxima semana, se espera tener una simulación demostrativa con datos, con los cálculos de yaw, pitch y roll.
+
+22/10/2020 - Intentamos hallar los valores para la simulación pero no encontramos nada.  
+Investigando cómo funciona Processing logramos crear dos gráficos 3D (cuyo código se encuentra en el repositorio).  
+La idea era teniendo el MPU6050, tomar los valores, calcular los ángulos yaw, pitch y roll. Pretendíamos usar un filtro complementario en base a la siguiente fórmula:  
+  
+ángulo = 0.98 * (ángulo + ánguloGiro * delta T) + 0.02 * ánguloAcelerómetro  
+  
+El filtro complementario es la unión de dos filtros (el paso alto del giroscopio y el paso bajo del acelerómetro), podríamos cambiar los valores 0.98 y 0.02 siempre y cuando entre los dos sumen 1.  
+  
+Al no tener valores para calcular los ángulos, se concordó utilizar una simulación en Processing para obtener los valores de la posición en base a la posición del mouse, pero nos encontramos con el problema de que nos falta el eje Z, ya que Processing no permite imprimir la posición en ese eje, solo en los ejes X e Y. 
