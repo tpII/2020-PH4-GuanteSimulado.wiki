@@ -20,3 +20,5 @@ La idea era teniendo el MPU6050, tomar los valores, calcular los ángulos yaw, p
 El filtro complementario es la unión de dos filtros (el paso alto del giroscopio y el paso bajo del acelerómetro), podríamos cambiar los valores 0.98 y 0.02 siempre y cuando entre los dos sumen 1.  
   
 Al no tener valores para calcular los ángulos, se concordó utilizar una simulación en Processing para obtener los valores de la posición en base a la posición del mouse, pero nos encontramos con el problema de que nos falta el eje Z, ya que Processing no permite imprimir la posición en ese eje, solo en los ejes X e Y. 
+
+25/10/2020 - Se entregó el informe de avance.
