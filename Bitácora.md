@@ -21,4 +21,6 @@ El filtro complementario es la unión de dos filtros (el paso alto del giroscopi
   
 Al no tener valores para calcular los ángulos, se concordó utilizar una simulación en Processing para obtener los valores de la posición en base a la posición del mouse, pero nos encontramos con el problema de que nos falta el eje Z, ya que Processing no permite imprimir la posición en ese eje, solo en los ejes X e Y. 
 
-25/10/2020 - Se entregó el informe de avance.
+25/10/2020 - Se entregó el informe de avance.  
+  
+12/11/2020 - Se discutió el tema del presupuesto y se levantó el servidor web usando Spring Boot. Se discutieron diferentes problemas a la hora de levantar y se creó la base de datos.
