@@ -23,4 +23,6 @@ Al no tener valores para calcular los ángulos, se concordó utilizar una simula
 
 25/10/2020 - Se entregó el informe de avance.  
   
-12/11/2020 - Se discutió el tema del presupuesto y se levantó el servidor web usando Spring Boot. Se discutieron diferentes problemas a la hora de levantar y se creó la base de datos.
+12/11/2020 - Se discutió el tema del presupuesto y se levantó el servidor web usando Spring Boot. Se discutieron diferentes problemas a la hora de levantar y se creó la base de datos.  
+  
+25/11/2020 - Se puso en funcionamiento el cliente web y se conectó con la base de datos de manera correcta, falta cargar los datos del Processing, cargar datos random para los valores que arrojaría el MPU6050 y exportar a Excel.
